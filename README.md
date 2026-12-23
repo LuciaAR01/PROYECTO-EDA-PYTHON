@@ -41,33 +41,3 @@ Si tiene alguna contribución, siempre es bienvenida. Si deseas mejorar este pro
 
 Lucía Alcedo Rodríguez.
 
-# **PROYECTO LÓGICA: KATAS DE PYTHON**
-
-📝​ **DESCRIPCIÓN**
-
-📂 **ESTRUCTURA DEL PROYECTO**
-
-├── 
-
-├── 
-
-├──
-
-├──README.md/ \#Descripción del proyecto.
-
-⚙️**HERRAMIENTAS**
-
-* Python  
-* Jupyter Notebook  
-* Visual Studio Code
-
-**📊​ DESARROLLO DEL PROYECTO**
-
-🤝​​​**CONTRIBUCIONES**
-
-Si tiene alguna contribución, siempre es bienvenida. Si deseas mejorar este proyecto, por favor abre un *pull request* o una *issue*.
-
-🖋️**AUTORA**
-
-Lucía Alcedo Rodríguez.
-
